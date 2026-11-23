@@ -1,0 +1,2 @@
+legalamines is a b2b software as a service product.
+where we provide services to small startups to companies, to help them with legal issues. which the companies would spend thousands of dollars just in lawyers fee only to understand if the case is genuine or just a scam to be ignored.
